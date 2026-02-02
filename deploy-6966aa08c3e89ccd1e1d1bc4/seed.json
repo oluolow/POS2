@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "note": "Replace this seed.json with your exported backup JSON if you want data preloaded on first use.",
+  "actualData": {},
+  "recurringExpenses": [],
+  "importedTransactions": [],
+  "currentMonth": {
+    "year": 2026,
+    "month": 1
+  }
+}
